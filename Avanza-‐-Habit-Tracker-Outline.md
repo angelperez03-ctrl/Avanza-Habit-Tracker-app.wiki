@@ -18,26 +18,48 @@ The backend for the Avanza application will use SQLite database. The database wi
 
 
 5. **Functionality:**
-	The main functions of Avanza will consist of:
+
+The main functions of Avanza will consist of:
+
 •	Create account (sign up functionality)
+
 •	Forgot password
+
 •	User authentication (sign in functionality)
+
 •	Create a new habit
+
 •	Edit existing habits
+
 •	Delete habits
+
 •	Add a name and description for each habit
+
 •	Select how frequently a habit should be completed
+
 •	Mark a habit as completed for the current day
+
 •	View complete and incomplete habits
+
 •	Track current habit streaks
+
 •	Track the longest streak for each habit
+
 •	View habit completion history
+
 •	Set reminder notifications for habits
+
 •	Show total weekly check-ins
+
 •	Show habit completion progress
+
 •	Display the user’s current weekly habit completion progress as a percentage
+
 •	Display weekly habit completion rate
+
 •	Settings
+
+•	Account Settings
 
 These will be the basic functionalities for the habit tracker application to be implemented within an 8-week timeframe. Optional features include a dark mode theme, achievements, and motivational messages if there is enough time.
  
