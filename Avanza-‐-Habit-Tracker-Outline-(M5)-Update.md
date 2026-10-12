@@ -196,7 +196,6 @@ Notifications are also tested by setting a reminder time and waiting for Android
 **Weeks 7–8**
 
 **Version 1.2 – Previous Updates**
-**Previous Week**
 
 •	Completed habit completion and progress tracking.
 
