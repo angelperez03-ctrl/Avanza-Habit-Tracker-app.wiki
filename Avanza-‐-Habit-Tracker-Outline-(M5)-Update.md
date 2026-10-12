@@ -191,12 +191,12 @@ Notifications are also tested by setting a reminder time and waiting for Android
 
 **Version Changelog 1.3**
 
-Avanza Habit Tracker – Version Changelog
-Version 1.3 – Final Update
-Weeks 7–8
+**Avanza Habit Tracker – Version Changelog**
+**Version 1.3 – Final Update**
+**Weeks 7–8**
 
-Version 1.2 – Previous Updates
-Previous Week
+**Version 1.2 – Previous Updates**
+**Previous Week**
 
 •	Completed habit completion and progress tracking.
 
@@ -230,8 +230,8 @@ Completed Settings and Account Settings functionality.
 
 •	Continued updating and pushing application changes to GitHub.
 
-Version 1.3 – Current Updates
-Remaining Project Weeks (7-8)
+**Version 1.3 – Current Updates**
+**Remaining Project Weeks (7-8)**
 
 •	Tested all major application features.
 
@@ -259,7 +259,7 @@ Remaining Project Weeks (7-8)
 
 •	Documented any additional modifications made before final submission.
 
-Final Version
+**Final Version**
 
 The changelog reflects the final version of the project. All changes have been committed and have been included within the final changelog.
 
